@@ -38,7 +38,6 @@ All notable changes. Format: [Keep a Changelog](https://keepachangelog.com/en/1.
   been short-circuited to the session's nested rendering, so `axtree` and
   `axtree-nested` returned byte-identical payloads and the eval's flat and
   nested observation arms compared the same thing.
-
 - Test flake: `pipe_reader_eof_cancels_a_writer_blocked_inside_io` asserted the
   blocked writer had been dropped the instant the call failed, but the writer is
   torn down by a separate task, so the assertion raced that task's scheduling
